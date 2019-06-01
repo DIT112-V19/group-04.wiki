@@ -12,3 +12,5 @@ The goal of the app is to let the user to communicate with the server by sending
 
 ## Non-Functional Requirements
 * The app shall be able to update the incoming-vehicle location on a map screen. 
+
+Reference to mile stone: [iOS Application](https://github.com/DIT112-V19/group-04/milestone/9)
