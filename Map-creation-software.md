@@ -11,4 +11,4 @@ The goal of map creation software is to be able to load an image file so that a 
 ## Non-Functional Requirements
 
 
-Referenced in [Map creation software!](https://github.com/DIT112-V19/group-04/milestone/7)
+Referenced in [Map creation software!](https://github.com/DIT112-V19/group-04/milestone/8)
