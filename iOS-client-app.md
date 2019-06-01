@@ -7,6 +7,7 @@ The goal of the app is to let the user to communicate with the server by sending
 * The user shall be able to input their source-location from a map screen.
 * The user shall be able to input their destination-location from a map screen.
 * The user shall be able to send pick-up request to the server.
+* The app shall be able to handle user's input data.
 * The app shall be able to communicate with the server.
 
 ## Non-Functional Requirements
